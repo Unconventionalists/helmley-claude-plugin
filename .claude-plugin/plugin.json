@@ -9,7 +9,14 @@
   },
   "homepage": "https://helmley.com",
   "repository": "https://github.com/Unconventionalists/helmley-claude-plugin",
-  "keywords": ["learning", "courses", "study", "professor"],
+  "license": "MIT",
+  "keywords": [
+    "learning",
+    "courses",
+    "study",
+    "professor"
+  ],
   "privacyPolicyUrl": "https://helmley.com/privacy",
-  "supportUrl": "https://helmley.com"
+  "supportUrl": "https://helmley.com",
+  "icon": ".claude-plugin/icon.png"
 }
