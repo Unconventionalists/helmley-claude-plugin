@@ -9,7 +9,7 @@
     {
       "name": "helmley",
       "source": "./",
-      "description": "Makes Claude your Helmley professor: it reads your course, your progress and Helmley's professor brief, and sends you plans to apply on your Today page."
+      "description": "Makes Claude your Helmley professor: it reads your course and your progress, teaches what is shaky, saves practice questions, and sends you plans to apply on your Today page."
     }
   ]
 }

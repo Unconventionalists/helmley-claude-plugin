@@ -1,8 +1,8 @@
 {
   "name": "helmley",
   "displayName": "Helmley",
-  "version": "0.1.0",
-  "description": "Makes Claude your Helmley professor: it reads your course, your progress and Helmley's professor brief, and sends you plans to apply on your Today page.",
+  "version": "0.2.0",
+  "description": "Makes Claude your Helmley professor: it reads your course and your progress, teaches what is shaky, saves practice questions, and sends you plans to apply on your Today page.",
   "author": {
     "name": "Helmley",
     "url": "https://helmley.com"
